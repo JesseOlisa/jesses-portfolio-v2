@@ -1,21 +1,19 @@
-'use client';
-
-import React from 'react';
-
-import HeroSection from '@/app/components/HeroSection';
-import SkillsSection from '@/app/components/SkillsSection';
-import ProjectSection from '@/app/components/ProjectSection';
+import Header from '@/app/components/Header';
+import Intro from '@/app/components/Intro';
+import Work from '@/app/components/Work';
+import Experience from '@/app/components/Experience';
 import Footer from '@/app/components/Footer';
 
-const Home = () => {
+export default function Home() {
 	return (
-		<main className='w-full min-h-screen relative'>
-			<HeroSection />
-			<SkillsSection />
-			<ProjectSection />
+		<>
+			<Header />
+			<main id='main'>
+				<Intro />
+				<Work />
+				<Experience />
+			</main>
 			<Footer />
-		</main>
+		</>
 	);
-};
-
-export default Home;
+}
